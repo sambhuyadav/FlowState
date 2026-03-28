@@ -279,13 +279,4 @@ The DSL can be extended to support:
 - History states
 - Custom serialization
 
-## License
 
-MIT OR Apache-2.0
-
-## Contributing
-
-Contributions are welcome! Please ensure:
-1. Code compiles without warnings
-2. Examples run successfully
-3. New features include example usage
