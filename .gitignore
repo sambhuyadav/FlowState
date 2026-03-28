@@ -1,0 +1,83 @@
+# Rust Build Artifacts
+/target/
+Cargo.lock
+**/*.rlib
+**/*.rmeta
+**/*.so
+**/*.dylib
+**/*.dll
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+.project
+.classpath
+.c9/
+*.sublime-project
+*.sublime-workspace
+.vscode-test
+.history/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Dependency directories
+node_modules/
+vendor/
+.cargo/
+
+# Debug symbols and profiling
+*.pdb
+*.prof
+.profdata
+
+# Coverage reports
+*.lcov
+coverage/
+tarpaulin-report.html
+
+# Local development files
+.env
+.env.local
+.env.*.local
+*.log
+debug.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.tmp/
+tmp/
+
+# Build cache directories
+.gradle/
+.cargo/registry/
+.cargo/git/
+
+# Benchmark results
+benches/target/
+
+# Generated files
+*.generated.rs
+
+# LSP and language server files
+.rls/
+.vscode-server/
+
+# Miscellaneous
+*.orig
+dist/
+build/
+.turbo

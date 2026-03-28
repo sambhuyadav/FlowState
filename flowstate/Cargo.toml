@@ -1,0 +1,28 @@
+[package]
+name = "flowstate"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+flowstate-macro = { path = "../flowstate-macro" }
+
+[dev-dependencies]
+
+[[example]]
+name = "network_connection"
+path = "../examples/network_connection.rs"
+
+[[example]]
+name = "order_processing"
+path = "../examples/order_processing.rs"
+
+[[example]]
+name = "traffic_light"
+path = "../examples/traffic_light.rs"
+
+[[example]]
+name = "media_player"
+path = "../examples/media_player.rs"
